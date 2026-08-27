@@ -1,0 +1,2 @@
+# Design-and-Implementation-of-a-Debugging-System-Using-C-preprocessor-Directives
+A custom C preprocessor implementation (my_Preprocessor) that parses .c source files and outputs processed .i files. Key features include:     Comment Removal: Strips single-line (//) and multi-line (/* */) comments.     Header Inclusion: Expands #include directives.     Macro Substitution: Replaces #define identifiers.     
